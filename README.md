@@ -4,7 +4,13 @@ A small, static, multilingual information site for GitHub Pages. It has no backe
 
 ## Preview locally
 
-Open `index.html` directly in a browser, or serve this folder with any local static web server. The first visit is in English. Use **Language** to switch between English and Simplified Chinese; the selected language is remembered on the device and carried between the home and privacy pages.
+From this folder, start Python's built-in local web server:
+
+```sh
+python3 -m http.server 8000
+```
+
+Open [http://localhost:8000](http://localhost:8000) in your browser to view the landing page. Stop the server with **Ctrl+C**. Alternatively, open `index.html` directly in a browser or use any local static web server. The first visit is in English. Use **Language** to switch between English and Simplified Chinese; the selected language is remembered on the device and carried between the home and privacy pages.
 
 ## Publish with GitHub Pages
 
