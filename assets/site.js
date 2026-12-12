@@ -91,7 +91,7 @@ document.addEventListener("keydown", (event) => {
 const supportEmail = window.RPI_N8N_CONFIG?.supportEmail?.trim();
 if (supportEmail) {
   document.querySelectorAll("[data-support-link]").forEach((link) => {
-    link.href = `mailto:${encodeURIComponent(supportEmail)}?subject=rpi-n8n%20User%20Support`;
+    link.href = `mailto:${supportEmail}?subject=${encodeURIComponent("rpi-n8n User Support")}`;
   });
 }
 document.querySelector("#year").textContent = new Date().getFullYear();
