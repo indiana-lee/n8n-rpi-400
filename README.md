@@ -16,7 +16,7 @@ Open [http://localhost:8000](http://localhost:8000) in your browser to view the 
 
 1. Push the contents of this folder to the repository's publishing branch (or the configured `/docs` folder).
 2. In the repository settings, enable GitHub Pages for that branch and folder.
-3. Keep `index.html`, `privacy.html`, and `assets/` together at the published root.
+3. Keep `index.html`, `privacy.html`, `site.webmanifest`, and `assets/` together at the published root. The 512 x 512 app icon is `assets/app-icon-512.png`.
 
 The site uses relative asset and page links, so it works from a project-site URL such as `https://username.github.io/repository/` as well as a custom domain.
 

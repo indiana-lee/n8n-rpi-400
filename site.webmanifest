@@ -1,0 +1,15 @@
+{
+  "name": "rpi-n8n",
+  "short_name": "rpi-n8n",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#101210",
+  "theme_color": "#101210",
+  "icons": [
+    {
+      "src": "assets/app-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
